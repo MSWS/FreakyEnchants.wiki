@@ -1,0 +1,23 @@
+# List of all permissions
+Permission | Description
+--- | ---
+freakyenchants.addenchant.[enchantment\|all] | Access to /addenchant [enchantment] [level]
+freakyenchants.addenchant.bypasslimit |
+freakyenchants.giveenchant |
+freakyenchants.giveenchant.[enchantment] | Access to /giveenchant [...]
+freakyenchants.giveenchant.bypasslimit |
+freakyenchants.enchanter | Access to the /enchanter shop GUI
+freakyenchants.enchanter.[create\|delete\|settype] | Access to /enchanter [...]
+freakyenchants.token.give |
+freakyenchants.token.set |
+freakyenchants.token.get |
+freakyenchants.token.get.others | Access to see other player's balances
+freakyenchants.token.shop | Access to /token shop (Basically /enchanter)
+freakyenchants.redeem | Access to the /redeem GUI
+freakyenchants.redeem.delete | Access to delete own tokens with Q
+
+Suggested Default Perms:
+
+freakyenchants.enchanter
+freakyenchants.token.get
+freakyenchants.shop
