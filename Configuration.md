@@ -3,7 +3,7 @@
 
 Jump to Section:
 * [Global](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#global-settings)
-* Sound
+* [Sound] (https://github.com/MSWS/FreakyEnchants/wiki/Configuration#sound-settings)
 * GUI
 
 Per-Enchantment Settings:
