@@ -1,5 +1,5 @@
-# Guide to configuring FreakyEnchants
-### FreakyEnchants has a large amount of customization within it. Nearly every single enchantment you can customize.
+## Guide to configuring FreakyEnchants
+#### FreakyEnchants has a large amount of customization within it. Nearly every single enchantment you can customize.
 
 ## F.A.Q
 **How do I disable an Enchantment?**
