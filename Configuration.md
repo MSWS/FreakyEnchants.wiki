@@ -40,3 +40,30 @@ NPC.AllowLeftClick | Whether or not the NPC can be interacted with using left cl
 NPC.AllowRightClick | Whether or not the NPC can be interacted with using right click | True or False
 Economy.Type | What type of Economy to use. XP won't work for offline players | XP, TOKEN, VAULT
 Economy.Precision | Only applies if you use XP. Number of digits after the decimal. | 2 is recommended for legibility
+AutoSmelt.Drops (TO BE MOVED) | List of blocks that will be converted, and into what | - 'IRON_ORE': IRON_INGOT
+DisabledWorlds.All | All Enchantments will be disabled in the listed worlds | - 'Vanilla'
+DisabledWorlds.[Enchantment] | The enchantment will be disabled in the listed worlds | - 'NoExcavation'
+
+***
+
+### Sound Settings
+_These settings apply not only to the sound section, but also to anywhere where sounds are specified_
+
+Sounds | The sound to be played. Add on Disabled: true to disable this sound | View available sounds [here](https://github.com/MSWS/FreakyEnchants/blob/master/src/org/mswsplex/enchants/utils/Sounds.java)
+Sounds.Pitch | The pitch of the sound to be played | Default is 1
+Sounds.Volume | The volume of the sound to be played | Default is 1
+
+Name | Explanation
+--- | ---
+GoToMain | When the player goes back to the enchantment category selector
+PurchasedEnchantment | When the player purchases an enchantment in the /enchanter GUI
+SelectedEnchantment | When the player select an enchantment in the /redeem GUI
+InsufficientFunds | When the player attempts to purchase an enchantment with an insufficient balance
+IterateLevels | When the player goes through the enchantment levels in the /enchanter GUI
+NextInventory | When the player goes into a category within the /enchanter GUI
+EnchantmentAdded | When the player successfully adds an enchantment to an item
+OpenEnchantmentInventory | When the player opens the enchanter GUI (Either through a command or NPC)
+CloseEnchantmentInventory | When the player closes the enchanter GUI
+OpenRedeemInventory | When the player opens the redeem GUI (with /redeem)
+CloseRedeemInventory | When the player closes the redeem GUI
+TokenDeleted | When the player deletes a token with Q
