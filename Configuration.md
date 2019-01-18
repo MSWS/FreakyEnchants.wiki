@@ -82,3 +82,42 @@ TokenDeleteLine | How to inform the player that Q deletes items
 ***
 
 ### Enchantment Settings
+_Most enchantments are extremely customizable_
+
+#### Generic
+```
+Probability:
+  1: #This will be the probability for the level 1 enchantment
+  2: #This will be the probability for the level 2 enchantment
+  3: #[...]
+  5: #The level 4 enchantment will default to the probability for 3
+```
+
+#### Special Cases
+_Tips: 20 ticks in one second, 1000 milliseconds in 1 second_
+
+Enchantment | Case | Explanation 
+--- | --- | ---
+Excavation | AllowCreative | If true, players in creative will still be able to use excavation
+Excavation | PlayEffect | If true, a block break effect will be played for each block broken
+Excavation | IteratePer | How often should `MaxBlocks` be broken (in ticks)
+Excavation | MaxBlocks | How many blocks should be broken every `IteratePer`
+Excavation | DontBreak | Which blocks will not be broken
+Rage | Multiplier | Multiplier for damage, each hit will be dmg * (combo ^ multiplier)
+Rage | ResetAfterKill | If true, the combo will be reset when the player kills an entity
+Revive | MinimumHealth | Minimum Health that the entity must be at for it to be healed
+Summoner | EntityType | Type of entity to spawn in, should be targettable (IronGolem, Wolf, Snowgolem, etc.)
+Barrage | RequireFullCharge | If true, the player must pull back the bow completely
+Barrage | UseInventoryArrows | If true, each barrage arrow will be removed from the player's inventory
+Barrage | AllowInfinity | If true and the player has infinity, arrows will not be removed
+Barrage | OffsetInaccuracy | How far apart from the origin can each arrow be
+Barrage | Spread | The spread of the arrows
+Barrage | Speed | How fast each arrow will be
+ExtraXP | MustBeSolid | If true, blocks such as tall grass, flowers, etc. will not count
+SelfDestruct | BreakBlocks | Whether or not the explosion will break blocks
+EnderShot | TeleportSound | Sound to be played when the player teleports
+EnderShot | DeleteArrow | If true, the arrow will be deleted when it lands
+FrostWalker | BlockTypes | List of blocks (in ascending order) to set, STATIONARY_WATER should be the last block
+DoubleJump | Strength | Strength of the double jump
+DoubleJump | JumpSound | Sound played when the player activates double jump
+ChainReaction | Reiterate | Whether or not the effect spreads to entities near the entities that are near the player
