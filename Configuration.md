@@ -2,7 +2,7 @@
 #### FreakyEnchants has a large amount of customization within it. Nearly every single enchantment you can customize.
 
 Jump to Section:
-* Global
+* [Global](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#global-settings)
 * Sound
 * GUI
 
