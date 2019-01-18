@@ -14,3 +14,31 @@ selfdestruct | Creates an explosion on death. Level determines power. (Chestplat
 speed | Provides infinite speed. Level determines amplifier. | 3
 spring | Provides infinite jump boost. Level determines amplifier. | 3
 summoner | When hit by melee, may summon "protectors". Level effects probability. | 5
+
+### Axe
+
+Enchantment ID | Description | Max Level
+--- | --- | ---
+Nightshade [Deprecated] | Has a chance of afflicting blindness to target. Level effects probability. | 3
+TreeFeller | Automatically harvests trees. Level effects speed. | 5
+
+### Bow
+Enchantment ID | Description | Max Level
+--- | --- | ---
+barrage | Shoots many arrows at once when shot. Level effects number of arrows. | 3
+endershot | Teleports the shooter where the arrow lands. Level effects cooldown. | 5
+explosive | Creates an explosion where the arrow lands. | 1
+stun | Has a chance of stunning the target. Level effects probability and duration. | 3
+toxicshot | Has a chance of afflicting poison to the target. Level effects probability and duration. | 5
+withershot | Has a chance of afflicting wither to the target. Level effects probability and duration. | 5
+
+
+### Pickaxe
+Enchantment ID | Description | Max Level
+--- | --- | ---
+autograb | Automatically adds block drops to the player's inventory | 1
+autosmelt | Automatically smelts block drops. | 1
+excavation | Mines in a X by X radius. Level effects radius. | 3
+explosion | Creates an explosion where the player mines. Level effects explosion power. | 3
+extraxp | Has a chance of giving xp when the player breaks a block. Level effects probability and xp amount. | 5
+oreseeking | Makes the player look at nearby ores. Level effects cooldown. | 5
