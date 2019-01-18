@@ -8,4 +8,4 @@ The easiest way to disable an enchantment is to remove it from the GUI. Note tha
 
 #### Can I change the max levels for enchantments?
 
-No, however administrators can override the max levels with /addenchant. If you add support for extra levels, they will be utilized.
+No, however administrators can override the max levels with /addenchant. If you add support for extra levels in the configuration, it will be utilized.
