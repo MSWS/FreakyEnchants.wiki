@@ -39,3 +39,4 @@ NPC.Name | The Display name that the NPC will have | "&a&lEnchanter"
 NPC.AllowLeftClick | Whether or not the NPC can be interacted with using left click | True or False
 NPC.AllowRightClick | Whether or not the NPC can be interacted with using right click | True or False
 Economy.Type | What type of Economy to use. XP won't work for offline players | XP, TOKEN, VAULT
+Economy.Precision | Only applies if you use XP. Number of digits after the decimal. | 2 is recommended for legibility
