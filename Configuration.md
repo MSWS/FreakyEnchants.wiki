@@ -118,6 +118,8 @@ SelfDestruct | BreakBlocks | Whether or not the explosion will break blocks
 EnderShot | TeleportSound | Sound to be played when the player teleports
 EnderShot | DeleteArrow | If true, the arrow will be deleted when it lands
 FrostWalker | BlockTypes | List of blocks (in ascending order) to set, STATIONARY_WATER should be the last block
+FrostWalker | Lifetime | How long until blocks are set back to water (in ticks)
 DoubleJump | Strength | Strength of the double jump
 DoubleJump | JumpSound | Sound played when the player activates double jump
 ChainReaction | Reiterate | Whether or not the effect spreads to entities near the entities that are near the player
+OreSeeking | IncludeOres | List of blocks to scan for
