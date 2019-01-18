@@ -2,11 +2,11 @@
 _A short summary of all enchantments can be found in the GUIs.yml file_
 
 Categories:
-* Armor
-* Axe
-* Bow
-* Pickaxe
-* Sword
+* [Armor](https://github.com/MSWS/FreakyEnchants/wiki/Enchantments#armor)
+* [Axe](https://github.com/MSWS/FreakyEnchants/wiki/Enchantments#axe)
+* [Bow](https://github.com/MSWS/FreakyEnchants/wiki/Enchantments#bow)
+* [Pickaxe](https://github.com/MSWS/FreakyEnchants/wiki/Enchantments#pickaxe)
+* [Sword](https://github.com/MSWS/FreakyEnchants/wiki/Enchantments#sword)
 
 ### Armor
 
