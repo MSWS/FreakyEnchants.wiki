@@ -1,6 +1,13 @@
 # Enchantments
 _A short summary of all enchantments can be found in the GUIs.yml file_
 
+Categories:
+Armor
+Axe
+Bow
+Pickaxe
+Sword
+
 ### Armor
 
 Enchantment ID | Description | Max Level
@@ -42,3 +49,16 @@ excavation | Mines in a X by X radius. Level effects radius. | 3
 explosion | Creates an explosion where the player mines. Level effects explosion power. | 3
 extraxp | Has a chance of giving xp when the player breaks a block. Level effects probability and xp amount. | 5
 oreseeking | Makes the player look at nearby ores. Level effects cooldown. | 5
+
+### Sword
+Enchantment ID | Description | Max Level
+--- | --- | ---
+chainreaction | Damages entities near the target, and damages entities near that entity, and so fourth. Level effects range and damage. | 5
+freeze | Has a chance of afflicting slowness to the target. | 5
+rage | For each combohit, damage is multiplied by damage * (multiplier ^ combo). | 1
+revive | Has a chance of healing the attacker if their health is low. Level affects amount healed. | 5
+severed | Has a chance of dropping the player's head when killed. | 5
+stormbreaker | Has a chance of summoning lightning on the target. Level affects probability | 5
+toxicpoint | Has a chance of afflicting poison to the target. Level affects probability and duration. | 5
+tripper | Converts all of the target's velocity to upwards velocity. Level affects multiplier. | 5
+witherpoint | Has a chance of afflicting wither to the target. Level affects probability and duration. | 5
