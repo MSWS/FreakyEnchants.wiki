@@ -5,11 +5,7 @@ Jump to Section:
 * [Global](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#global-settings)
 * [Sound](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#sound-settings)
 * [GUI](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#gui-settings)
-
-Per-Enchantment Settings:
-* Generic
-* Progress Bar
-
+* [Enchantments](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#enchantment-settings)
 
 ***
 
@@ -82,7 +78,7 @@ TokenDeleteLine | How to inform the player that Q deletes items
 ***
 
 ### Enchantment Settings
-_Most enchantments are extremely customizable_
+Most enchantments are extremely customizable
 
 #### Generic
 ```
@@ -94,7 +90,7 @@ Probability:
 ```
 
 #### Special Cases
-_Tips: 20 ticks in one second, 1000 milliseconds in 1 second_
+_Tip: 20 ticks in one second, 1000 milliseconds in 1 second_
 
 Enchantment | Case | Explanation 
 --- | --- | ---
