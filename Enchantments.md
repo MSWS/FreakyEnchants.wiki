@@ -2,11 +2,11 @@
 _A short summary of all enchantments can be found in the GUIs.yml file_
 
 Categories:
-Armor
-Axe
-Bow
-Pickaxe
-Sword
+* Armor
+* Axe
+* Bow
+* Pickaxe
+* Sword
 
 ### Armor
 
