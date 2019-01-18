@@ -19,5 +19,7 @@ freakyenchants.redeem.delete | Access to delete own tokens with Q
 Suggested Default Perms:
 
 freakyenchants.enchanter
+
 freakyenchants.token.get
+
 freakyenchants.shop
