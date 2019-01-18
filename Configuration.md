@@ -3,8 +3,8 @@
 
 Jump to Section:
 * [Global](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#global-settings)
-* [Sound] (https://github.com/MSWS/FreakyEnchants/wiki/Configuration#sound-settings)
-* GUI
+* [Sound](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#sound-settings)
+* [GUI](https://github.com/MSWS/FreakyEnchants/wiki/Configuration#gui-settings)
 
 Per-Enchantment Settings:
 * Generic
@@ -67,3 +67,18 @@ CloseEnchantmentInventory | When the player closes the enchanter GUI
 OpenRedeemInventory | When the player opens the redeem GUI (with /redeem)
 CloseRedeemInventory | When the player closes the redeem GUI
 TokenDeleted | When the player deletes a token with Q
+
+***
+
+### GUI Settings
+Name | Explanation
+--- | ---
+EnchantmentSuffix | Lore to add on to the current lore when there are multiple levels
+DefaultSpawnedItemsType | Default icon for items spawned in with /giveenchant
+NoTokens | Icon to display in the GUI when the player has no tokens
+TokenTitle | Display Name of tokens
+TokenDeleteLine | How to inform the player that Q deletes items
+
+***
+
+### Enchantment Settings
