@@ -2,24 +2,25 @@
 Permission | Description
 --- | ---
 freakyenchants.addenchant.[enchantment\|all] | Access to /addenchant [enchantment] [level]
-freakyenchants.addenchant.bypasslimit |
-freakyenchants.giveenchant |
+freakyenchants.addenchant.bypasslimit | Access to exceed the max-level of all enchantments
+freakyenchants.giveenchant | Access to /giveenchant
 freakyenchants.giveenchant.[enchantment] | Access to /giveenchant [...]
-freakyenchants.giveenchant.bypasslimit |
+freakyenchants.giveenchant.bypasslimit | Access to exceed the max-level of all enchantments
 freakyenchants.enchanter | Access to the /enchanter shop GUI
 freakyenchants.enchanter.[create\|delete\|settype] | Access to /enchanter [...]
-freakyenchants.token.give |
-freakyenchants.token.set |
-freakyenchants.token.get |
+freakyenchants.token.give | Access to /token give 
+freakyenchants.token.set | Access to /token set
+freakyenchants.token.get | Access to /token get (Themselves)
 freakyenchants.token.get.others | Access to see other player's balances
 freakyenchants.token.shop | Access to /token shop (Basically /enchanter)
 freakyenchants.redeem | Access to the /redeem GUI
 freakyenchants.redeem.delete | Access to delete own tokens with Q
 
-Suggested Default Perms:
-
+##### Suggested Default Perms:
+```
 freakyenchants.enchanter
-
 freakyenchants.token.get
-
-freakyenchants.shop
+freakyenchants.token.shop
+freakyenchants.redeem
+freakyenchants.redeem.delete
+```
