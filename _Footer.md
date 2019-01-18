@@ -1,1 +1,1 @@
-Have any further questions with FreakyEnchants? Feel free to ask me at **MSWS#9499**
+Have any further questions? Feel free to contact me at **MSWS#9499**
