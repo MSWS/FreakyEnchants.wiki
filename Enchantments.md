@@ -26,8 +26,7 @@ summoner | When hit by melee, may summon "protectors". Level effects probability
 
 Enchantment ID | Description | Max Level
 --- | --- | ---
-Nightshade [Deprecated] | Has a chance of afflicting blindness to target. Level effects probability. | 3
-TreeFeller | Automatically harvests trees. Level effects speed. | 5
+treefeller | Automatically harvests trees. Level effects speed. | 5
 
 ### Bow
 Enchantment ID | Description | Max Level
@@ -55,6 +54,7 @@ Enchantment ID | Description | Max Level
 --- | --- | ---
 chainreaction | Damages entities near the target, and damages entities near that entity, and so fourth. Level effects range and damage. | 5
 freeze | Has a chance of afflicting slowness to the target. | 5
+nghtshade | Has a chance of afflicting blindness to target. Level effects probability. | 3
 rage | For each combohit, damage is multiplied by damage * (multiplier ^ combo). Level effects multiplier. | 5
 revive | Has a chance of healing the attacker if their health is low. Level affects amount healed. | 5
 severed | Has a chance of dropping the player's head when killed. | 5
