@@ -12,6 +12,7 @@ Categories:
 
 Enchantment ID | Description | Max Level
 --- | --- | ---
+alarmer | Plays a sound at nearby entities/players. Level effects range. | 5
 burning | When hit by a melee attack, may set the attacker on fire. Level effects probability and burn time. | 5
 doublejump | Gives the player a double jump. Level effects cooldown.  (Boots)| 5
 frostwalker | Replaces water with solid blocks, allowing movement on water. Level effects range. (Boots) | 5
