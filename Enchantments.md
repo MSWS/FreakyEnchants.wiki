@@ -55,7 +55,7 @@ Enchantment ID | Description | Max Level
 --- | --- | ---
 chainreaction | Damages entities near the target, and damages entities near that entity, and so fourth. Level effects range and damage. | 5
 freeze | Has a chance of afflicting slowness to the target. | 5
-rage | For each combohit, damage is multiplied by damage * (multiplier ^ combo). | 1
+rage | For each combohit, damage is multiplied by damage * (multiplier ^ combo). Level effects multiplier. | 5
 revive | Has a chance of healing the attacker if their health is low. Level affects amount healed. | 5
 severed | Has a chance of dropping the player's head when killed. | 5
 stormbreaker | Has a chance of summoning lightning on the target. Level affects probability | 5
