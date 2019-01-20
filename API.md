@@ -10,4 +10,4 @@ public void addEnchantmentToPlayer(Player player, String customName, int level) 
 }
 ```
 
-Note that FreakyEnchants is [open source](https://github.com/MSWS/FreakyEnchant), if you have any questions make sure to check the source first!
+Note that FreakyEnchants is [open source](https://github.com/MSWS/FreakyEnchants), if you have any questions make sure to check the source first!
