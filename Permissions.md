@@ -15,6 +15,7 @@ freakyenchants.token.get.others | Access to see other player's balances
 freakyenchants.token.shop | Access to /token shop (Basically /enchanter)
 freakyenchants.redeem | Access to the /redeem GUI
 freakyenchants.redeem.delete | Access to delete own tokens with Q
+freakyenchants.autoupdater | Access to outdated messages on join
 
 ##### Suggested Default Perms:
 ```
