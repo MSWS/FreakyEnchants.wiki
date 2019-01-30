@@ -28,6 +28,8 @@ summoner | When hit by melee, may summon "protectors". Level effects probability
 Enchantment ID | Description | Max Level
 --- | --- | ---
 treefeller | Automatically harvests trees. Level effects speed. | 5
+chucker | Gives the player the ability to throw their axe. Level effects throw strength and damage dealt | 5
+recall | Automatically teleports the item back to the player if throw via chucker | 1
 
 ### Bow
 Enchantment ID | Description | Max Level
