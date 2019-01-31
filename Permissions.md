@@ -16,6 +16,7 @@ freakyenchants.token.shop | Access to /token shop (Basically /enchanter)
 freakyenchants.redeem | Access to the /redeem GUI
 freakyenchants.redeem.delete | Access to delete own tokens with Q
 freakyenchants.autoupdater | Access to outdated messages on join
+freakyenchants.changelog | Access to changelog messages on join
 
 ##### Suggested Default Perms:
 ```
