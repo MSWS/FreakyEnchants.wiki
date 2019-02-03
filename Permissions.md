@@ -17,6 +17,8 @@ freakyenchants.redeem | Access to the /redeem GUI
 freakyenchants.redeem.delete | Access to delete own tokens with Q
 freakyenchants.autoupdater | Access to outdated messages on join
 freakyenchants.changelog | Access to changelog messages on join
+freakyenchants.command | Access to /freakyenchants
+freakyenchants.command.[subcommand] | Access to /freakyenchants (changelog/version/etc)
 
 ##### Suggested Default Perms:
 ```
