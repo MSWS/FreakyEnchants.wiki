@@ -42,7 +42,7 @@ explosive | Creates an explosion where the arrow lands. | 1
 stun | Has a chance of stunning the target. Level affects probability and duration. | 3
 toxicshot | Has a chance of afflicting poison to the target. Level affects probability and duration. | 5
 withershot | Has a chance of afflicting wither to the target. Level affects probability and duration. | 5
-
+electric | Summons lightning where the arrow lands. Level affects cooldown. | 5
 
 ### Pickaxe
 Enchantment ID | Description | Max Level
