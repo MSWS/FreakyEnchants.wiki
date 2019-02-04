@@ -1,7 +1,7 @@
 # List of all permissions
 Permission | Description
 --- | ---
-freakyenchants.addenchant.[enchantment|all] | Access to /addenchant [enchantment] <level>
+freakyenchants.addenchant.[enchantment\|all] | Access to /addenchant [enchantment] <level>
 freakyenchants.addenchant.bypasslimit | Access to exceed the max-level of all enchantments
 freakyenchants.addenchant.applicable | Access to /addenchant applicable <level>
 freakyenchants.giveenchant | Access to /giveenchant
