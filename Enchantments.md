@@ -18,6 +18,7 @@ doublejump | Gives the player a double jump. Level affects cooldown.  (Boots)| 5
 frostwalker | Replaces water with solid blocks, allowing movement on water. Level affects range and lifetime. (Boots) | 5
 hearty | Increases the wearer's maximum health. Level determines amount. | 5
 heatshield | Provides infinite fire protection potion effect. | 1
+invisible | Provides infinite invisibility. | 1
 netherwalker | Replaces lava with solid blocks, allowing movement on lava. Level affects range and lifetime. (Boots) | 5
 selfdestruct | Creates an explosion on death. Level determines power. (Chestplate) | 5
 speed | Provides infinite speed. Level determines amplifier. | 3
@@ -60,7 +61,8 @@ Enchantment ID | Description | Max Level
 --- | --- | ---
 chainreaction | Damages entities near the target, and damages entities near that entity, and so fourth. Level affects range and damage. | 5
 freeze | Has a chance of afflicting slowness to the target. | 5
-nghtshade | Has a chance of afflicting blindness to target. Level affects probability. | 3
+instak | Has a chance of instantly killing the target. Level affects probability. | 5
+nightshade | Has a chance of afflicting blindness to target. Level affects probability. | 3
 rage | For each combohit, damage is multiplied by damage * (multiplier ^ combo). Level affects multiplier. | 5
 revive | Has a chance of healing the attacker if their health is low. Level affects amount healed. | 5
 severed | Has a chance of dropping the player's head when killed. | 5
