@@ -48,13 +48,14 @@ electric | Summons lightning where the arrow lands. Level affects cooldown. | 5
 ### Pickaxe
 Enchantment ID | Description | Max Level
 --- | --- | ---
+antigravity | Makes physics blocks (gravel and sand) not fall down. Level affects duration | 5
 autograb | Automatically adds block drops to the player's inventory | 1
 autosmelt | Automatically smelts block drops. | 1
 excavation | Mines in a X by X radius. Level affects radius. | 3
 explosion | Creates an explosion where the player mines. Level affects explosion power. | 3
 extraxp | Has a chance of giving xp when the player breaks a block. Level affects probability and xp amount. | 5
 oreseeking | Makes the player look at nearby ores. Level affects cooldown. | 5
-antigravity | Makes physics blocks (gravel and sand) not fall down. Level affects duration | 5
+repairer | Has a chance of repairing a tool when used. Level affects probability and amount. | 5
 
 ### Sword
 Enchantment ID | Description | Max Level
