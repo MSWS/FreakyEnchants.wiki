@@ -15,6 +15,7 @@ Enchantment ID | Description | Max Level
 alarmer | Plays a sound at nearby entities/players. Level affects range. | 5
 burning | When hit by a melee attack, may set the attacker on fire. Level affects probability and burn time. | 5
 doublejump | Gives the player a double jump. Level affects cooldown.  (Boots)| 5
+flight | Provided infinite flight. | 1
 frostwalker | Replaces water with solid blocks, allowing movement on water. Level affects range and lifetime. (Boots) | 5
 hearty | Increases the wearer's maximum health. Level determines amount. | 5
 heatshield | Provides infinite fire protection potion effect. | 1
