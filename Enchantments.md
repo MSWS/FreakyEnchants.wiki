@@ -26,6 +26,7 @@ speed | Provides infinite speed. Level determines amplifier. | 3
 spring | Provides infinite jump boost. Level determines amplifier. | 3
 softtouch | Allows players to jump on crops without destroying them. (Boots) | 1
 summoner | When hit by melee, may summon "protectors". Level affects probability. | 5
+xpheal | When holding shift, uses some of your XP to heal yourself. See config for levels. | 5
 
 ### Axe
 
